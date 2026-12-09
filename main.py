@@ -1,3 +1,50 @@
+# AI DEVELOPMENT LOG
+#
+# Copilot Prompt 1:
+## Help me plan a beginner-friendly Python English Learning Assistant with vocabulary, verbs, grammar quizzes, mistake review, and saved learning progress before writing the code.
+# Copilot Prompt 2:
+## Create the complete first version of English Learning Assistant in main.py with vocabulary practice, regular and irregular verbs, grammar quizzes, scoring, input validation, and JSON data storage.
+# Copilot Prompt 3:
+## Improve the application by adding difficulty levels, percentage scores, grammar explanations, encouraging messages, and the option to practice incorrect answers again. Test the new features and preserve saved progress.
+# Copilot Prompt 4:
+## Create a professional README.md for my English Learning Assistant project, including its purpose, main features, technologies, running instructions, difficulty levels, and future improvements.
+# Copilot Prompt 5:
+## Create a .gitignore file to exclude saved learning progress, the virtual environment, Python cache files, and environment configuration without modifying existing files.
+# One problem or bug I encountered:
+## I encountered a syntax error when I added the AI Development Log to my Python file.
+# How I fixed it:
+## I added the comment symbol (#) and separated the development log from the original Python code.
+# One change I made myself without Copilot:
+## I manually added three new vocabulary words: achievement, knowledge, and confidence, with their Spanish translations.
+# One feature of my project that I am most proud of:
+# I am most proud of the feature that allows students to review their mistakes and practice incorrect answers again.
+#
+# PROGRAM EXPLANATION
+#
+# 1. What does your program do?
+# My program helps students learn English by practicing
+# vocabulary, regular and irregular verbs, and grammar.
+# It also saves progress and allows students to review
+# their incorrect answers.
+#
+# 2. Explain two important functions in your program.
+# The vocabulary practice function helps students
+# translate English words into Spanish and checks
+# their answers.
+# The progress-saving function stores learning
+# results in a JSON file so students can continue
+# learning in future sessions.
+#
+# 3. What was one problem you encountered?
+# I encountered a syntax error when adding my AI
+# Development Log. I fixed it by using comment
+# symbols to separate the text from the Python code.
+#
+# 4. What did Copilot help you with the most?
+# Copilot helped me organize the program and create
+# its main features. For example, it helped me add
+# difficulty levels and a system to review mistakes.
+#
 """A beginner-friendly English practice application for the terminal."""
 
 import json
@@ -11,7 +58,10 @@ DIFFICULTY_LEVELS = ("Beginner", "Intermediate", "Advanced")
 
 # English words and their Spanish translations.
 VOCABULARY = [
-    {"english": "apple", "spanish": "manzana"},
+ {"english": "achievement", "spanish": "logro"},
+    {"english": "knowledge", "spanish": "conocimiento"},
+    {"english": "confidence", "spanish": "confianza"},   
+     {"english": "apple", "spanish": "manzana"},
     {"english": "book", "spanish": "libro"},
     {"english": "bread", "spanish": "pan"},
     {"english": "breakfast", "spanish": "desayuno"},
